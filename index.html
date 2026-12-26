@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rodrigo Domínguez · Desarrollador full stack</title>
+  <meta name="description" content="Desarrollador full stack .NET, Java y SQL en Buenos Aires. APIs, integraciones, sistemas distribuidos e IA aplicada a logística.">
+  <meta property="og:title" content="Rodrigo Domínguez · Desarrollador full stack">
+  <meta property="og:description" content=".NET · Java · SQL Server · PostgreSQL · IA aplicada a logística">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f6feb'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3ERD%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #f7f8fa; --surface: #ffffff; --text: #18202c; --muted: #5d6878; --border: #e2e6ec;
+      --accent: #1f6feb; --accent-soft: #e8f0fe;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f141b; --surface: #171d26; --text: #e7eaf0; --muted: #9aa4b2; --border: #2a3240;
+        --accent: #5b9bff; --accent-soft: #1b2a44;
+        color-scheme: dark;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+    header { padding: 72px 0 40px; }
+    h1 { font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .role { font-size: 1.15rem; color: var(--muted); margin: 0 0 20px; }
+    .lead { font-size: 1.1rem; max-width: 640px; margin: 0 0 24px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text); font-weight: 500;
+    }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn:hover { text-decoration: none; border-color: var(--accent); }
+    section { padding: 32px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 20px; }
+    .projects { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; }
+    .card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+    .card p { margin: 0 0 14px; color: var(--muted); flex: 1; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .tag { font-size: 0.78rem; padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+    .job { display: grid; grid-template-columns: 170px 1fr; gap: 4px 24px; margin-bottom: 26px; }
+    .job .when { color: var(--muted); font-size: 0.92rem; padding-top: 2px; }
+    .job h3 { margin: 0; font-size: 1.05rem; }
+    .job .org { color: var(--muted); margin: 0 0 8px; }
+    .job ul { margin: 0; padding-left: 18px; }
+    .job li { margin-bottom: 4px; }
+    .stack { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .stack div { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+    .stack strong { display: block; margin-bottom: 4px; }
+    .stack span { color: var(--muted); font-size: 0.95rem; }
+    footer { padding: 32px 0 56px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--border); }
+    @media (max-width: 600px) {
+      header { padding-top: 48px; }
+      .job { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Rodrigo Domínguez</h1>
+      <p class="role">Desarrollador full stack · .NET · Java · SQL · Buenos Aires, Argentina</p>
+      <p class="lead">
+        Diseño, desarrollo y opero la plataforma de sistemas de una empresa de logística: APIs, integraciones,
+        aplicaciones web y Android, bases de datos, infraestructura en AWS y un agente de IA que atiende
+        a clientes y al equipo.
+      </p>
+      <div class="links">
+        <a class="btn primary" href="https://www.linkedin.com/in/rodri-dominguez-b8b320238/">LinkedIn</a>
+        <a class="btn" href="https://github.com/roezdominguez">GitHub</a>
+        <a class="btn" href="mailto:roezdominguez@gmail.com">roezdominguez@gmail.com</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Proyectos</h2>
+      <div class="projects">
+        <article class="card">
+          <h3>Plataforma logística distribuida</h3>
+          <p>
+            Réplica ejecutable de la arquitectura que opero en producción. Nginx reparte la carga entre réplicas .NET
+            sin estado; todas consumen una misma cola de trabajos con claims atómicos en SQL Server (lease, heartbeat
+            y fencing token), así ningún trabajo se ejecuta dos veces. Web Java en Tomcat con patrón BFF y un agente de
+            IA con herramientas autorizadas por usuario.
+          </p>
+          <div class="tags">
+            <span class="tag">ASP.NET Core</span><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span>
+            <span class="tag">Nginx</span><span class="tag">Tomcat</span><span class="tag">OpenAI</span><span class="tag">Docker</span>
+          </div>
+          <a href="https://github.com/roezdominguez/logistics-platform-demo">Ver código →</a>
+        </article>
+        <article class="card">
+          <h3>Exportador de estructuras SQL</h3>
+          <p>
+            Exporta la estructura vigente de todas las bases SQL Server y PostgreSQL de un servidor a scripts que las
+            recrean de corrido, ordenados por dependencia. Sin instalar nada. La CI lo prueba recreando bases con casos
+            difíciles y comparándolas objeto por objeto.
+          </p>
+          <div class="tags">
+            <span class="tag">PowerShell</span><span class="tag">T-SQL</span><span class="tag">PostgreSQL</span><span class="tag">GitHub Actions</span>
+          </div>
+          <a href="https://github.com/roezdominguez/sql-schema-exporter">Ver código →</a>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experiencia</h2>
+      <div class="job">
+        <div class="when">sept. 2022 – actualidad</div>
+        <div>
+          <h3>Jefe de Operaciones y Desarrollo de Sistemas</h3>
+          <p class="org">Empresa de logística y comercio</p>
+          <ul>
+            <li>Plataforma ASP.NET Core con dos APIs (externa e interna) detrás de Nginx, workers en segundo plano y colas compartidas entre instancias.</li>
+            <li>Integraciones con Salesforce, Shopify, WhatsApp Cloud API, Google Chat y Google Sheets.</li>
+            <li>Agente de IA multicanal con OpenAI: herramientas con permisos por usuario, historial en PostgreSQL y derivación a operadores.</li>
+            <li>Webs operativas en Java (Tomcat), chat en vivo con WebSockets y apps Android con sincronización offline.</li>
+            <li>Operación de la infraestructura en AWS EC2: despliegues, proxy inverso, bases SQL Server y PostgreSQL.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">feb. 2009 – abr. 2022</div>
+        <div>
+          <h3>De cadete a Gerente de sucursal</h3>
+          <p class="org">Cadena de supermercados</p>
+          <ul>
+            <li>Gerente de sucursal en cuatro formatos: equipo, objetivos de venta, dotación, mermas y rentabilidad.</li>
+            <li>Antes, jefe de administración: contabilidad, inventarios, compras y recursos humanos.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tecnologías</h2>
+      <div class="stack">
+        <div><strong>Backend</strong><span>C#, ASP.NET Core, Dapper, EF Core, Java, Servlets/JSP, Worker Services</span></div>
+        <div><strong>Datos</strong><span>SQL Server, PostgreSQL, MySQL, Salesforce SOQL</span></div>
+        <div><strong>Web y móvil</strong><span>JavaScript, HTML/CSS, Android (Java, Room, Retrofit)</span></div>
+        <div><strong>IA e integraciones</strong><span>OpenAI tool calling, WhatsApp Cloud API, Shopify GraphQL, Google APIs, OAuth</span></div>
+        <div><strong>Infraestructura</strong><span>AWS EC2, Nginx, Tomcat, IIS, Docker, PowerShell, GitHub Actions</span></div>
+      </div>
+    </section>
+
+    <footer>
+      Técnico en Programación (E.T. N.º 3 «María Sánchez de Thompson») · Programa de Desarrollo Gerencial y Liderazgo (UCA) ·
+      Español nativo, inglés técnico
+    </footer>
+  </div>
+</body>
+</html>
